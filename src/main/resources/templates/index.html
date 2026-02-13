@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personas</title>
+</head>
+<body>
+    <h1>Personas</h1>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>dni</th>
+        </tr>
+        <tr th:each="persona : ${personas}">
+            <td th:text="${persona.id}"></td>
+            <td th:text="${persona.nombre}"></td>
+            <td th:text="${persona.apellido}"></td>
+            <td th:text="${persona.dni}"></td>
+        </tr>
+    <button><a th:href="@{/crearPersona}"></a>Crear persona</button>    
+</body>
+</html>
